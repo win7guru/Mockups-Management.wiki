@@ -2,7 +2,8 @@
 1. Masking objects
 2. Shading
 3. Alignment
-4. Integration with Other Programs
+4. Overlay and Underlay
+5. Integration with Other Programs
 
 # Masking
 
@@ -18,6 +19,11 @@ Shading, to me is the process of creating a gradient that gives the control a mo
 Alignment, to me is an integral part to creating a nice mockup.  Aligning an object has many benefits, such as:
        1. Precise layout of controls
        2. Better look and feel for end users 
+
+# Overlay and Underlay
+
+Overlay, to me is a translucent rectangle placed over a background.  This can create the appearance of a chrome look.
+Underlay, to me is a solid rectangle placed behind the overlay, so that you can obstruct and image, while retaining the chrome look.
 
 # Integration with Other Programs
 
