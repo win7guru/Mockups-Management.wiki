@@ -1,2 +1,0 @@
-# Testing Custom Sidebar
-`CODE`
